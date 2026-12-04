@@ -1,0 +1,16 @@
+# Visual Studio build output
+Debug/
+Release/
+x64/
+.vs/
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.sdf
+*.suo
+*.user
+*.vcxproj.filters
+
+# Runtime save file generated next to the exe
+highscore.txt
